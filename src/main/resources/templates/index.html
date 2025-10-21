@@ -1,0 +1,19 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Оплата</title>
+</head>
+<body>
+<h1>Оплата депозита</h1>
+
+<form th:action="@{/pay}" method="post" th:object="${form}">
+    <label>Сумма (EUR):
+        <input type="number" step="0.01" min="0.01" th:field="*{amount}" required/>
+    </label>
+    <button type="submit">Оплатить</button>
+</form>
+
+<div th:if="${error}" th:text="${error}" style="color:red;"></div>
+</body>
+</html>

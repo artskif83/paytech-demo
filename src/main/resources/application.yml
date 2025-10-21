@@ -1,0 +1,6 @@
+server:
+  port: 8080
+
+paytech:
+  base-url: https://engine-sandbox.pay.tech/api/v1
+  token: cAmmvalAikARkB81fgxgMtnMbEdNbuWa

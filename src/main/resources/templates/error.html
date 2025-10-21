@@ -1,0 +1,12 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Ошибка оплаты</title>
+</head>
+<body>
+<h1>Ошибка</h1>
+<p th:text="${errorMessage}">Произошла ошибка.</p>
+<p><a th:href="@{/}">Вернуться на главную</a></p>
+</body>
+</html>
